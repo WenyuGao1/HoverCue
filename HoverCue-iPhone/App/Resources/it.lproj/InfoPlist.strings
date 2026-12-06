@@ -1,0 +1,2 @@
+"CFBundleDisplayName" = "HoverCue";
+"NSMicrophoneUsageDescription" = "HoverCue usa il microfono solo dopo la tua selezione o autorizzazione esplicita. L’audio non viene salvato né caricato. La cronologia è facoltativa e disattivata per impostazione predefinita.";

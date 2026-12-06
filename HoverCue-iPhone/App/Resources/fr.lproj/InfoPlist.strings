@@ -1,0 +1,2 @@
+"CFBundleDisplayName" = "HoverCue";
+"NSMicrophoneUsageDescription" = "HoverCue utilise le microphone uniquement après votre sélection ou autorisation explicite. Aucun audio n’est conservé ni envoyé. L’historique texte est facultatif et désactivé par défaut.";

@@ -1,5 +1,7 @@
 # Architecture · 技术架构
 
+## Mac
+
 ```mermaid
 flowchart LR
     S["App or system audio<br/>应用或系统音频"] --> C["ScreenCaptureKit audio"]
@@ -30,3 +32,9 @@ The Xcode project uses the macOS SDK and has no Swift package resolution step. m
 Xcode 工程直接使用 macOS SDK，无需解析 Swift 软件包。语音和翻译资源的下载由 macOS 管理，Apple 智能功能取决于硬件和系统配置。设置与可选历史保存在用户的应用容器中，源码不包含示例数据库或真实录音。
 
 The app bundles its preview landscape as `OverlayPreviewLandscape.png` in the Xcode asset catalog. See the [asset provenance note](../THIRD_PARTY_NOTICES.md).
+
+## iPhone and iPad · 移动端
+
+The [mobile app](../HoverCue-iPhone/README.md) uses an independent SwiftUI target. [MobileAudio](../HoverCue-iPhone/App/MobileAudio.swift) connects the device microphone and headphone output, [MobileModel](../HoverCue-iPhone/App/MobileModel.swift) manages the session, and [Core](../HoverCue-iPhone/App/Core/) handles bounded streaming, on-device translation, and optional local text history. The operating system provides speech resources, translation resources, and voices.
+
+[移动版](../HoverCue-iPhone/README.zh-CN.md)使用独立的 SwiftUI 工程，通过本机麦克风收音，在应用内显示双语字幕，并可通过耳机朗读译文。语音、翻译资源和朗读音色由系统提供。

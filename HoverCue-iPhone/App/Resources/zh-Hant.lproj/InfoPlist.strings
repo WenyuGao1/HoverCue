@@ -1,0 +1,2 @@
+"CFBundleDisplayName" = "HoverCue";
+"NSMicrophoneUsageDescription" = "HoverCue 僅在你選擇麥克風來源或主動允許後使用麥克風。音訊不儲存、不上傳；文字記錄可選且預設關閉。";

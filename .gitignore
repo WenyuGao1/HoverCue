@@ -12,6 +12,7 @@ dist/
 *.profraw
 *.dmg
 *.pkg
+*.ipa
 
 # Local signing material and settings
 *.cer

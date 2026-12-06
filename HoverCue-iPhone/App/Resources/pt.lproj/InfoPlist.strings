@@ -1,0 +1,2 @@
+"CFBundleDisplayName" = "HoverCue";
+"NSMicrophoneUsageDescription" = "O HoverCue usa o microfone apenas após a sua seleção ou autorização explícita. O áudio nunca é guardado nem enviado. O histórico é opcional e está desativado por predefinição.";

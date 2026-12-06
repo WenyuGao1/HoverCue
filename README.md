@@ -4,12 +4,13 @@
 
 <h1 align="center">HoverCue</h1>
 
-<p align="center"><strong>Live bilingual captions for Mac</strong></p>
+<p align="center"><strong>Live bilingual captions for Mac, iPhone, and iPad</strong></p>
 
-<p align="center">Follow meetings, courses and videos with the original speech and its translation in a floating caption window. Speech recognition and translation run on your Mac.</p>
+<p align="center">Follow meetings, courses, and videos with bilingual captions on Mac. On iPhone and iPad, follow spoken audio from the microphone on screen or hear translations through headphones.</p>
 
 <p align="center">
   <strong><a href="https://github.com/WenyuGao1/HoverCue/releases/download/v1.0.2/HoverCue-v1.0.2-macOS-arm64.dmg">Download for Mac</a></strong>
+  · <a href="#iphone-and-ipad">iPhone and iPad · Source and screenshots</a>
   · <a href="https://github.com/WenyuGao1/HoverCue/releases/latest">Release notes</a>
   · <a href="README.zh-CN.md">简体中文</a>
 </p>
@@ -63,6 +64,17 @@ Choose the microphone, one Mac app, or all system audio. Set the spoken and tran
 
 *Screenshots taken on macOS. The main window and caption appearance use the v1.0.2 landscape. The captions are built in, and the history page shows its initial empty state.*
 
+## iPhone and iPad
+
+The mobile app displays live bilingual captions from the device microphone. Turn on **Interpretation** to hear translated speech through connected headphones while captions are running. After the language resources are installed, speech recognition and translation run on the device.
+
+<a href="HoverCue-iPhone/Screenshots/iphone-live-captions.png"><img src="HoverCue-iPhone/Screenshots/iphone-live-captions.png" width="205" alt="HoverCue on iPhone showing live English–Chinese captions and the Interpretation toggle"></a>
+<a href="HoverCue-iPhone/Screenshots/ipad-live-captions.png"><img src="HoverCue-iPhone/Screenshots/ipad-live-captions.png" width="330" alt="HoverCue on iPad showing the sidebar and live bilingual captions"></a>
+
+*App screenshots from the iOS and iPadOS simulators with sample captions.*
+
+Use Xcode to build the shared iPhone and iPad app. It requires **iOS or iPadOS 27.1 or later**. [Mobile build instructions and more screenshots](HoverCue-iPhone/README.md)
+
 ## Download and use
 
 1. **Install and open HoverCue.** Download the DMG, drag HoverCue to **Applications**, and try opening it there. [Official download](https://github.com/WenyuGao1/HoverCue/releases/latest)
@@ -112,7 +124,7 @@ The verification script checks localized resources, runs the macOS tests, analyz
 
 ## Feedback
 
-Report issues with your macOS and HoverCue versions, language pair, audio source type and steps that use sample material. Keep real audio, captions, translations, exported histories and meeting screenshots private. [GitHub Issues](https://github.com/WenyuGao1/HoverCue/issues)
+Report issues with your device model, OS and HoverCue versions, language pair, audio source type, and steps that use sample material. Keep real audio, captions, translations, exported histories and meeting screenshots private. [GitHub Issues](https://github.com/WenyuGao1/HoverCue/issues)
 
 ## License
 

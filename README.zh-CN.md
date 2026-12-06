@@ -4,12 +4,13 @@
 
 <h1 align="center">HoverCue</h1>
 
-<p align="center"><strong>Mac 上的实时双语悬浮字幕</strong></p>
+<p align="center"><strong>适用于 Mac、iPhone 和 iPad 的实时双语字幕</strong></p>
 
-<p align="center">开会、听课或看视频时，在屏幕上同时看原文和译文。语音识别和翻译在 Mac 上完成。</p>
+<p align="center">在 Mac 上开会、听课或看视频时，可通过悬浮字幕同时看原文和译文。iPhone 和 iPad 版可翻译麦克风收到的讲话，也可以用耳机听译文。</p>
 
 <p align="center">
   <strong><a href="https://github.com/WenyuGao1/HoverCue/releases/download/v1.0.2/HoverCue-v1.0.2-macOS-arm64.dmg">下载 Mac 安装包</a></strong>
+  · <a href="#iphone-和-ipad">iPhone 和 iPad · 源码与截图</a>
   · <a href="https://github.com/WenyuGao1/HoverCue/releases/latest">发布说明</a>
   · <a href="README.md">English</a>
 </p>
@@ -63,6 +64,17 @@
 
 *实拍自 macOS。主窗口和字幕外观页显示 v1.0.2 的山湖底图。字幕来自内置预览，历史页显示初次使用时的空白状态。*
 
+## iPhone 和 iPad
+
+移动版通过本机麦克风收音，在应用内显示原文和译文。连接耳机并开启「同传」后，可以边看字幕边听译文。下载所需语言资源后，识别和翻译均在设备上完成。
+
+<a href="HoverCue-iPhone/Screenshots/iphone-live-captions.png"><img src="HoverCue-iPhone/Screenshots/iphone-live-captions.png" width="205" alt="HoverCue 在 iPhone 上显示中英实时字幕和同传开关"></a>
+<a href="HoverCue-iPhone/Screenshots/ipad-live-captions.png"><img src="HoverCue-iPhone/Screenshots/ipad-live-captions.png" width="330" alt="HoverCue 在 iPad 上显示侧边栏和实时双语字幕"></a>
+
+*截图来自 iPhone 和 iPad 模拟器中运行的应用，字幕是示例内容。*
+
+iPhone 和 iPad 共用一个 Xcode 工程，最低支持 **iOS/iPadOS 27.1**。[移动版安装说明和更多截图](HoverCue-iPhone/README.zh-CN.md)
+
 ## 下载和使用
 
 1. **安装并打开 HoverCue。** 下载 DMG，把 HoverCue 拖进「应用程序」，再从那里尝试打开。[官方下载](https://github.com/WenyuGao1/HoverCue/releases/latest)
@@ -112,7 +124,7 @@ open DerivedData/Build/Products/Debug/HoverCue.app
 
 ## 反馈
 
-报告问题时请注明 macOS 与 HoverCue 版本、语言组合和音源类型，并用演示素材给出复现步骤。请把真实音频、字幕、译文、导出记录和会议截图留在本机。 [GitHub Issues](https://github.com/WenyuGao1/HoverCue/issues)
+提交问题时，请提供设备型号、系统和 HoverCue 版本、语言组合、音源类型，以及用示例内容重现的步骤。请勿附上真实录音、字幕、译文、导出的历史记录或会议截图。[GitHub Issues](https://github.com/WenyuGao1/HoverCue/issues)
 
 ## 许可证
 

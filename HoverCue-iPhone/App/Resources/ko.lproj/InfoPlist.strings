@@ -1,0 +1,2 @@
+"CFBundleDisplayName" = "HoverCue";
+"NSMicrophoneUsageDescription" = "HoverCue는 마이크를 선택하거나 명시적으로 허용한 후에만 마이크를 사용합니다. 오디오는 저장하거나 업로드하지 않습니다. 텍스트 기록은 선택 사항이며 기본적으로 꺼져 있습니다.";

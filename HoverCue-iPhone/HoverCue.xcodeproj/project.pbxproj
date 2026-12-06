@@ -1,0 +1,403 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 71;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		BB9CA986187E55319AF8E7DF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 65706ADD234751F49ABF8DEB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 09401EC048495C6A93EBBB4C;
+			remoteInfo = HoverCue;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		40BEC8337F29561E9C6535E6 /* HoverCueUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HoverCueUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4B1F4308F4A85F92B64D548F /* HoverCue.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HoverCue.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DA55381778285C19BB233D52 /* HoverCueTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HoverCueTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		5B441517A951540F8866691B /* App */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = App; sourceTree = "<group>"; };
+		7F5C0748C31E585C8CC487E9 /* Tests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Tests; sourceTree = "<group>"; };
+		F71963150D7359AE801700EE /* UITests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = UITests; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		283AC7E74F39513EA9D638E8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9AF1E408D1CE550F9CCFCD6D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E8690749509E5CB7A0B059A1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		29F9CFF9D48B558A80F5CCBE = {
+			isa = PBXGroup;
+			children = (
+				5B441517A951540F8866691B /* App */,
+				7F5C0748C31E585C8CC487E9 /* Tests */,
+				F71963150D7359AE801700EE /* UITests */,
+				38FD28D4CC7A5334980B62FA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		38FD28D4CC7A5334980B62FA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4B1F4308F4A85F92B64D548F /* HoverCue.app */,
+				DA55381778285C19BB233D52 /* HoverCueTests.xctest */,
+				40BEC8337F29561E9C6535E6 /* HoverCueUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		09401EC048495C6A93EBBB4C /* HoverCue */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 17E358F2C84757B7A7B6AE69 /* Build configuration list for PBXNativeTarget "HoverCue" */;
+			buildPhases = (
+				C4313C24ACA558D6B95F3B54 /* Sources */,
+				283AC7E74F39513EA9D638E8 /* Frameworks */,
+				6D5976432A56588DA9D5FD09 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				5B441517A951540F8866691B /* App */,
+			);
+			name = HoverCue;
+			productName = HoverCue;
+			productReference = 4B1F4308F4A85F92B64D548F /* HoverCue.app */;
+			productType = "com.apple.product-type.application";
+		};
+		5BC1312F55355CCB858E0325 /* HoverCueUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A738AFE46D856B0AD9B263B /* Build configuration list for PBXNativeTarget "HoverCueUITests" */;
+			buildPhases = (
+				2FEB1377E1895431A0741D95 /* Sources */,
+				9AF1E408D1CE550F9CCFCD6D /* Frameworks */,
+				C823EF54C3A351A3942A6AA3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				658D1FD3BFC45C9AAF93232B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F71963150D7359AE801700EE /* UITests */,
+			);
+			name = HoverCueUITests;
+			productName = HoverCueUITests;
+			productReference = 40BEC8337F29561E9C6535E6 /* HoverCueUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		B1CA55D4AA5659F99BD58921 /* HoverCueTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EAA52B0447F55EA0B31090FE /* Build configuration list for PBXNativeTarget "HoverCueTests" */;
+			buildPhases = (
+				DA9BE6AF77B7575ABFF4B43A /* Sources */,
+				E8690749509E5CB7A0B059A1 /* Frameworks */,
+				766E1D183DBD5768A810D9AB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0F88AE98B1115737A5519F50 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7F5C0748C31E585C8CC487E9 /* Tests */,
+			);
+			name = HoverCueTests;
+			productName = HoverCueTests;
+			productReference = DA55381778285C19BB233D52 /* HoverCueTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		65706ADD234751F49ABF8DEB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2720;
+			};
+			buildConfigurationList = 47C5387647025FA793599535 /* Build configuration list for PBXProject "HoverCue" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				de,
+				es,
+				fr,
+				it,
+				ja,
+				ko,
+				pt,
+				"zh-Hans",
+				"zh-Hant",
+			);
+			mainGroup = 29F9CFF9D48B558A80F5CCBE;
+			productRefGroup = 38FD28D4CC7A5334980B62FA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				09401EC048495C6A93EBBB4C /* HoverCue */,
+				B1CA55D4AA5659F99BD58921 /* HoverCueTests */,
+				5BC1312F55355CCB858E0325 /* HoverCueUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6D5976432A56588DA9D5FD09 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		766E1D183DBD5768A810D9AB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C823EF54C3A351A3942A6AA3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2FEB1377E1895431A0741D95 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4313C24ACA558D6B95F3B54 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DA9BE6AF77B7575ABFF4B43A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0F88AE98B1115737A5519F50 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 09401EC048495C6A93EBBB4C /* HoverCue */;
+			targetProxy = BB9CA986187E55319AF8E7DF /* PBXContainerItemProxy */;
+		};
+		658D1FD3BFC45C9AAF93232B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 09401EC048495C6A93EBBB4C /* HoverCue */;
+			targetProxy = BB9CA986187E55319AF8E7DF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		09D3BCE836A35DF68F5AF000 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wenyugao.hovercue.iphone.uitests;
+				PRODUCT_NAME = HoverCueUITests;
+				TEST_TARGET_NAME = HoverCue;
+			};
+			name = Debug;
+		};
+		293D154A91A85CE091EDEA2E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wenyugao.hovercue.iphone.uitests;
+				PRODUCT_NAME = HoverCueUITests;
+				TEST_TARGET_NAME = HoverCue;
+			};
+			name = Release;
+		};
+		38920F1C7FEE58C5831E8C08 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wenyugao.hovercue.iphone.tests;
+				PRODUCT_NAME = HoverCueTests;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HoverCue.app/HoverCue";
+			};
+			name = Debug;
+		};
+		3EB29D998A3956AEA8E9B86D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = HoverCue;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "HoverCue uses the selected microphone for offline captions. Audio is never saved.";
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wenyugao.hovercue.iphone;
+				PRODUCT_NAME = HoverCue;
+			};
+			name = Release;
+		};
+		8948F5BE61E4573E80CB679D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.1;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		895847C51D285A03BB4EDF93 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = HoverCue;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "HoverCue uses the selected microphone for offline captions. Audio is never saved.";
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wenyugao.hovercue.iphone;
+				PRODUCT_NAME = HoverCue;
+			};
+			name = Debug;
+		};
+		A6616CC1B0925D1A908A082A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wenyugao.hovercue.iphone.tests;
+				PRODUCT_NAME = HoverCueTests;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HoverCue.app/HoverCue";
+			};
+			name = Release;
+		};
+		C29BABD4164A5F5DA1896F09 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.1;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		17E358F2C84757B7A7B6AE69 /* Build configuration list for PBXNativeTarget "HoverCue" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				895847C51D285A03BB4EDF93 /* Debug */,
+				3EB29D998A3956AEA8E9B86D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1A738AFE46D856B0AD9B263B /* Build configuration list for PBXNativeTarget "HoverCueUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				09D3BCE836A35DF68F5AF000 /* Debug */,
+				293D154A91A85CE091EDEA2E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		47C5387647025FA793599535 /* Build configuration list for PBXProject "HoverCue" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8948F5BE61E4573E80CB679D /* Debug */,
+				C29BABD4164A5F5DA1896F09 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EAA52B0447F55EA0B31090FE /* Build configuration list for PBXNativeTarget "HoverCueTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				38920F1C7FEE58C5831E8C08 /* Debug */,
+				A6616CC1B0925D1A908A082A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 65706ADD234751F49ABF8DEB /* Project object */;
+}
