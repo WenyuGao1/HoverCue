@@ -6,7 +6,7 @@
 
 <p align="center"><strong>Live bilingual captions for Mac, iPhone, and iPad</strong></p>
 
-<p align="center">Follow meetings, courses, and videos with bilingual captions on Mac. On iPhone and iPad, follow spoken audio from the microphone on screen or hear translations through headphones.</p>
+<p align="center">HoverCue turns audio from Mac apps, system audio, or a microphone into floating bilingual subtitles. On iPhone and iPad, it translates speech from the microphone and can read the translation aloud through headphones. Speech recognition and translation work offline after the required Apple language resources are installed.</p>
 
 <p align="center">
   <strong><a href="https://github.com/WenyuGao1/HoverCue/releases/download/v1.0.2/HoverCue-v1.0.2-macOS-arm64.dmg">Download for Mac</a></strong>
